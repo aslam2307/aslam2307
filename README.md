@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Aslam Syed 👋
 
-<!--
-**aslam2307/aslam2307** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graduate Software Engineer based in London, UK, with an **MSc in Computing (Distinction)** from the University of Roehampton. I build software with a focus on practical AI and full-stack web development, and I'm currently open to work in software engineering roles.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** Java, Python, JavaScript
+- **Web:** Node.js, Express, Flask, Pug, HTML, CSS
+- **Data:** MySQL
+- **Cloud & tools:** AWS, Docker, Git, GitHub
+- **AI:** LLMs, LangChain, Ollama, IBM Watsonx
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- **[University of Roehampton AI Chatbot](https://github.com/aslam2307/Msc-Project)** — MSc project combining rule-based responses with generative AI, using Python, Flask, LangChain, Ollama and IBM Watsonx, with retrieval over structured university data.
+- **[Neighbourhood Help Network](https://github.com/aslam2307/Neighborhood-Help-Network)** — full-stack team project for posting and browsing local help requests, built with Node.js, Express, Pug, MySQL and Docker.
+
+## Connect
+- [LinkedIn](https://www.linkedin.com/in/aslam-syed-1b17b4450)
+- 📍 London, United Kingdom
